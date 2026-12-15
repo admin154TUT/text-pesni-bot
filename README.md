@@ -1,18 +1,12 @@
-# Text Pesni — find song lyrics in Telegram
+# Text Pesni — найти текст песни в Telegram
 
-[![Telegram bot](https://img.shields.io/badge/Telegram-@text_pesni_robot-2CA5E0?logo=telegram)](https://t.me/text_pesni_robot?start=s_gh)
+[![Telegram bot](https://img.shields.io/badge/Telegram-@text_pesni_robot-2CA5E0?logo=telegram)](https://t.me/text_pesni_robot?start=s_gh_readme)
 
 > **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
 >
 > **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
 >
 > Independent project. Not affiliated with Suno AI.
-
-
-**Text Pesni** (@text_pesni_robot) is a Telegram bot that finds song lyrics by title, by a link (YouTube, Spotify, Apple Music, Suno) or by a line from the chorus. Returns the lyrics in chat (long lyrics come as a `.txt` file). Free, no registration.
-
-**Bot:** [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-tekst-pesni.html
-
 
 ## По-русски: найти текст песни
 
@@ -272,6 +266,13 @@
 
 Попробуйте строку, ссылку или второго бота @ai_pesnya_bot.
 
+
+
+**Text Pesni** (@text_pesni_robot) is a Telegram bot that finds song lyrics by title, by a link (YouTube, Spotify, Apple Music, Suno) or by a line from the chorus. Returns the lyrics in chat (long lyrics come as a `.txt` file). Free, no registration.
+
+**Bot:** [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh_readme) · **Guide (RU):** https://sunomp3.net/bot-tekst-pesni.html
+
+
 ## Features
 
 - Search by title: `Artist - Title`
@@ -295,12 +296,12 @@ The bot says so honestly instead of returning a different song.
 
 ## Other bots
 
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — download Suno AI tracks to MP3
-- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh) — WAV without compression
-- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) — cut a song
-- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals
-- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — music from video
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — TikTok video without watermark, 20/day
+- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_readme) — download Suno AI tracks to MP3
+- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh_readme) — WAV without compression
+- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh_readme) — cut a song
+- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh_readme) — remove vocals
+- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_readme) — music from video
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) — TikTok video without watermark, 20/day
 
 ## About the developer
 
