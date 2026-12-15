@@ -281,7 +281,7 @@
 - Long lyrics as a `.txt` file for subtitles or karaoke
 - If several songs share a title, the bot shows options to choose from
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
