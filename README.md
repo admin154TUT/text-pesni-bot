@@ -2,7 +2,7 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@text_pesni_robot-2CA5E0?logo=telegram)](https://t.me/text_pesni_robot?start=s_gh)
 
-**Text Pesni** (@text_pesni_robot) is a Telegram bot that finds song lyrics by title, by a link (YouTube, Spotify, Apple Music, Suno) or by a line from the chorus. Returns the lyrics in chat and as a `.txt` file. Free, no registration.
+**Text Pesni** (@text_pesni_robot) is a Telegram bot that finds song lyrics by title, by a link (YouTube, Spotify, Apple Music, Suno) or by a line from the chorus. Returns the lyrics in chat (long lyrics come as a `.txt` file). Free, no registration.
 
 **Bot:** [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-tekst-pesni.html
 
@@ -270,7 +270,7 @@
 - Search by title: `Artist - Title`
 - Search by link: YouTube, Spotify, Apple Music, Suno
 - Search by a line from the chorus
-- Lyrics as a `.txt` file for subtitles or karaoke
+- Long lyrics as a `.txt` file for subtitles or karaoke
 - If several songs share a title, the bot shows options to choose from
 
 **Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
