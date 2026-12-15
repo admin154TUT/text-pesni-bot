@@ -27,7 +27,7 @@ The bot says so honestly instead of returning a different song.
 
 ## Other bots
 
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — download Suno AI tracks to MP3 320
+- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — download Suno AI tracks to MP3
 - [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh) — WAV without compression
 - [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) — cut a song
 - [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals
