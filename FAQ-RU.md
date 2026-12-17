@@ -1,7 +1,7 @@
 
 # Найти текст песни — частые формулировки (RU)
 
-**Бот:** [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh_faq) · **Страница:** https://sunomp3.net/bot-tekst-pesni.html
+**Бот:** [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh_faq) — **Текст песни • Тексты песен • Найти • Поиск текста** · **Страница:** https://sunomp3.net/bot-tekst-pesni.html
 
 50 вопросов-ответов; подробности — в [README](README.md).
 Ищет текст по названию, строке и ссылке (YouTube, Spotify, Apple Music, Suno); в чате, длинный текст — файлом .txt. По звуку не определяет, не переводит и не сочиняет. В описании проекта указан лимит до 10 запросов в сутки.
