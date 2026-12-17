@@ -1,4 +1,4 @@
-# Text Pesni — найти текст песни в Telegram
+# Текст песни • Тексты песен • Найти • Поиск текста — @text_pesni_robot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@text_pesni_robot-2CA5E0?logo=telegram)](https://t.me/text_pesni_robot?start=s_gh_readme)
 
